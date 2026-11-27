@@ -1,24 +1,6 @@
-:root {
-  --paper: #f6f3ee; --ink: #1c1b1a; --muted: #6b6762; --rule: #e2ddd5;
-  --blue: #0097d6; --orange: #f26100; --green: #5a960a; --purple: #5f249f; --red: #ef3340;
-}
-@media (prefers-color-scheme: dark) {
-  :root { --paper: #121214; --ink: #f4f2ee; --muted: #a29e98; --rule: #2a2a2e; }
-}
-* { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink);
-  font: 18px/1.55 "Overpass", -apple-system, system-ui, sans-serif; }
-.lines { height: 10px; background: linear-gradient(to bottom,
-  var(--blue) 0 20%, var(--orange) 20% 40%, var(--green) 40% 60%, var(--purple) 60% 80%, var(--red) 80%); }
-main { max-width: 640px; margin: 0 auto; padding: 56px 16px 72px; }
-header { display: flex; align-items: center; gap: 18px; margin-bottom: 36px; }
-header img { width: 72px; height: 72px; border-radius: 16px; }
-header a { color: inherit; text-decoration: none; }
-h1 { font-size: 40px; font-weight: 800; margin: 0; letter-spacing: -0.01em; }
-h2 { font-size: 22px; font-weight: 800; margin: 36px 0 8px; }
-p { margin: 0 0 14px; }
+:root { --paper: #f6f3ee; --ink: #1c1b1a; }
+@media (prefers-color-scheme: dark) { :root { --paper: #121214; --ink: #f4f2ee; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.55 -apple-system, system-ui, sans-serif; }
+main { max-width: 640px; margin: 0 auto; padding: 56px 16px; }
+h1 { font-size: 32px; margin: 0 0 16px; }
 .lede { font-size: 22px; }
-.muted, footer { color: var(--muted); }
-a { color: var(--blue); }
-footer { border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 18px; font-size: 15px; }
-footer a { color: inherit; margin-right: 16px; }
